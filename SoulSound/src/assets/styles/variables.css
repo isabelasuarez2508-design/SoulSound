@@ -1,0 +1,11 @@
+:root {
+    --color-primary: #9D8AE3;
+    --color-secondary: #7257D6;
+    --color-tertiary: #B0A1E8;
+    --color-light: #CFC6F1;
+
+    --color-white: #FFFFFF;
+    --color-background: #F8F7FC;
+
+    --font-primary: Arial, sans-serif;
+}

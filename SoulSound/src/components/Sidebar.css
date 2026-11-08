@@ -1,0 +1,35 @@
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    padding: 25px 20px;
+    background-color: var(--color-white);
+    border-right: 1px solid #eee;
+}
+
+.sidebar-title {
+    margin-bottom: 30px;
+}
+
+.sidebar-title h2 {
+    color: var(--color-secondary);
+    font-size: 18px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar-menu a {
+    text-decoration: none;
+    color: #555;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar-menu a:hover {
+    background-color: var(--color-light);
+    color: var(--color-secondary);
+}

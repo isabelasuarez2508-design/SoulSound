@@ -1,0 +1,80 @@
+.inventory-page {
+    width: 100%;
+}
+
+.inventory-header {
+    margin-bottom: 25px;
+}
+
+.inventory-header h2 {
+    color: var(--color-secondary);
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.inventory-header p {
+    color: #888;
+    font-size: 14px;
+}
+
+.inventory-table-container {
+    background-color: var(--color-white);
+    padding: 20px;
+    border-radius: 12px;
+    overflow-x: auto;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.inventory-table th,
+.inventory-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.inventory-table th {
+    color: var(--color-secondary);
+    background-color: #f8f6ff;
+}
+
+.inventory-table td {
+    color: #555;
+}
+
+.empty-message {
+    padding: 25px;
+    text-align: center;
+    color: #999;
+}
+
+.inventory-search {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+.inventory-search:focus {
+    border-color: var(--color-secondary);
+}
+
+.delete-button {
+    padding: 8px 12px;
+    background-color: #fce8eb;
+    color: #c03950;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background-color: #f5d2d9;
+}
